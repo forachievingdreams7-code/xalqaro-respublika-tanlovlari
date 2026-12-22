@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uz-Cyrl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Халқаро ва республика танловлари</title>
+<style>
+:root{--bg:#fff;--row:#eef3fb;--ink:#15181e;--navy:#0a2265;--blue:#2f5597;--val:#0a2265;--axis:#c3ccdd;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1020;--row:#141c34;--ink:#e8ecf6;--navy:#142e7a;--blue:#4a74c9;--val:#a9c3ff;--axis:#34405f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0b1020;--row:#141c34;--ink:#e8ecf6;--navy:#142e7a;--blue:#4a74c9;--val:#a9c3ff;--axis:#34405f;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.25 Arial,Helvetica,sans-serif}
+main{max-width:520px;margin:auto;padding:12px;overflow:hidden}
+header{display:flex;align-items:center;gap:10px;background:linear-gradient(110deg,var(--navy) 35%,var(--blue),var(--navy) 65%);background-size:300% 100%;color:#fff;border-radius:16px;padding:14px;margin-bottom:10px;animation:drop .7s ease-out both,flow 6s ease-in-out infinite}
+h1{flex:1;font-size:19px;text-align:center}
+ul{list-style:none}
+li{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);opacity:0;transform:translateX(-40px);transition:.5s ease-out var(--d,0ms)}
+li:nth-child(odd){background:var(--row)}
+li span{padding:7px 6px;align-self:center}
+li div{display:flex;align-items:center;border-left:2px solid var(--axis);min-height:32px}
+i{flex:none;height:14px;width:0;background:var(--blue);position:relative;overflow:hidden;transition:width 1.3s cubic-bezier(.2,.8,.2,1) calc(var(--d,0ms) + .2s)}
+i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#fff9 50%,transparent 70%);animation:shine 2.2s linear infinite}
+li.on{opacity:1;transform:none}
+li.on i{width:calc((100% - 30px)*var(--w));min-width:4px}
+b{margin-left:6px;color:var(--val)}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;padding:4px;opacity:0;transform:translateY(24px);transition:.6s}
+footer.on{opacity:1;transform:none}
+footer div{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--navy);color:#fff;border-radius:14px;padding:12px;font-weight:700;animation:pulse 2.8s ease-in-out infinite}
+footer div+div{background:var(--blue);animation-delay:1.4s}
+footer strong{font-size:32px}
+@keyframes drop{from{opacity:0;transform:translateY(-30px)}}
+@keyframes flow{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes pulse{50%{transform:scale(1.03)}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Халқаро ва республика олимпиада ва танловлари</h1></header>
+<ul>
+<li><span>Туркманистон «Иқтисодиёт»</span><div><i style="--w:1.000"></i><b data-n="37">37</b></div></li>
+<li><span>DATA SCIENCE ўқув курслари бўйича стипендия</span><div><i style="--w:0.541"></i><b data-n="20">20</b></div></li>
+<li><span>XVI Евросиё ёшлар иқтисодиёт форуми</span><div><i style="--w:0.486"></i><b data-n="18">18</b></div></li>
+<li><span>RoUzVitye халқаро олимпиадаси</span><div><i style="--w:0.297"></i><b data-n="11">11</b></div></li>
+<li><span>Марказий банк стипендияси</span><div><i style="--w:0.243"></i><b data-n="9">9</b></div></li>
+<li><span>«Молиявий хавфсизлик» республика босқичи</span><div><i style="--w:0.243"></i><b data-n="9">9</b></div></li>
+<li><span>OMOUS математика олимпиадаси</span><div><i style="--w:0.216"></i><b data-n="8">8</b></div></li>
+<li><span>Халқаро статистика олимпиада (Москва)</span><div><i style="--w:0.162"></i><b data-n="6">6</b></div></li>
+<li><span>Статистика олимпиадаси (республика босқичи)</span><div><i style="--w:0.162"></i><b data-n="6">6</b></div></li>
+<li><span>Молиявий саводхонлик олимпиадалари</span><div><i style="--w:0.162"></i><b data-n="6">6</b></div></li>
+<li><span>«Ёзги университет - 2026»</span><div><i style="--w:0.135"></i><b data-n="5">5</b></div></li>
+<li><span>Бухоро математика олимпиадаси (BIMO)</span><div><i style="--w:0.108"></i><b data-n="4">4</b></div></li>
+<li><span>Бухгалтерия вокруг нас</span><div><i style="--w:0.081"></i><b data-n="3">3</b></div></li>
+<li><span>Туркманистон молия олимпиадаси</span><div><i style="--w:0.081"></i><b data-n="3">3</b></div></li>
+<li><span>Транспорт соҳасидаги лойиҳалар танлови</span><div><i style="--w:0.081"></i><b data-n="3">3</b></div></li>
+<li><span>Миллий статистика қўмитаси стипендияси</span><div><i style="--w:0.054"></i><b data-n="2">2</b></div></li>
+<li><span>«Молиявий хавфсизлик» халқаро босқичи</span><div><i style="--w:0.054"></i><b data-n="2">2</b></div></li>
+<li><span>RoUzVitye республика босқичи</span><div><i style="--w:0.054"></i><b data-n="2">2</b></div></li>
+<li><span>RUDN математика олимпиадаси</span><div><i style="--w:0.054"></i><b data-n="2">2</b></div></li>
+<li><span>RUDN математика олимпиадаси - 2026</span><div><i style="--w:0.027"></i><b data-n="1">1</b></div></li>
+<li><span>TaxIn танлови - 2026</span><div><i style="--w:0.027"></i><b data-n="1">1</b></div></li>
+<li><span>Мақолалар танлови (Мирзо Улуғбек)</span><div><i style="--w:0.027"></i><b data-n="1">1</b></div></li>
+</ul>
+<footer>
+<div><strong data-n="30">30</strong><span>дан ортиқ<br>танловлар</span></div>
+<div><strong data-n="300">300</strong><span>дан ортиқ<br>натижа</span></div>
+</footer>
+</main>
+<script>
+function count(el,wait){const end=+el.dataset.n;el.textContent=0;setTimeout(()=>{const s=performance.now();(function f(t){const p=Math.max(0,Math.min((t-s)/1300,1));el.textContent=Math.round(end*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)})(s)},wait)}
+const io=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target,d=k++*90;t.style.setProperty('--d',d+'ms');t.classList.add('on');t.querySelectorAll('[data-n]').forEach(x=>count(x,d));io.unobserve(t)})},{threshold:.2});
+document.querySelectorAll('li,footer').forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
